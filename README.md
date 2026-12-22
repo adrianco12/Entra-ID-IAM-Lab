@@ -9,7 +9,7 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 
 ---
 
-## Phase 1: Hybrid Environment Setup 
+## [Phase 1: Hybrid Environment Setup](Phase-1-Hybrid-Environment-Setup)
 *Goal: Building the on-premises AD DS environment and establishing hybrid identity sync with Microsoft Entra ID.*
 
 * **Step 1: Architecture Overview** — Defined the hybrid topology and explained why I chose the architecture in this lab. 
