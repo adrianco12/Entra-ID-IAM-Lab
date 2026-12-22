@@ -6,23 +6,21 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 * **On-Premises Domain:** `apex.local` (NetBIOS: `APEX`)
 * **Domain Controller:** `DC01.apex.local` (Windows Server 2022 on VirtualBox)
 * **Cloud Tenant:** Microsoft Entra ID (with P2 / E5 trial capabilities)
-* **Hybrid Integration:** Microsoft Entra Cloud Sync (Password Hash Sync)
-* **Test Identities:** Marcus Vance (`mvance@apex.local`, SOC Analyst, SecOps) & Elena
 
 ---
 
-## Phase 1: Hybrid Environment Setup ✅
-*Foundation: Building the on-premises AD DS environment and establishing hybrid identity sync with Microsoft Entra ID.*
+## Phase 1: Hybrid Environment Setup 
+*Goal: Building the on-premises AD DS environment and establishing hybrid identity sync with Microsoft Entra ID.*
 
 * **Step 1: Architecture Overview** — Defined the hybrid topology, naming conventions, OU hierarchy (`ApexCorp` → `Departments` → `SecOps`), and Zero Trust goals.
 * **Step 2: Entra ID Tenant and Windows Server Setup** — Provisioned the Entra ID tenant and configured the Windows Server 2022 VM in VirtualBox.
 * **Step 3: Promoting to Active Directory Domain Controller** — Installed AD DS and promoted `DC01` to establish the `apex.local` forest and domain.
 * **Step 4: Creating Organizational Units and Accounts** — Built the `ApexCorp` OU structure and created test user accounts with populated attributes (`Department`, `Job Title`).
-* **Step 5: Deploy Entra Cloud Sync (Hybrid Identity)** — Installed the provisioning agent on `DC01`, configured scoping filters, validated Password Hash Sync, and resolved VirtualBox clock-drift/Service Bus quarantine issues.
+* **Step 5: Deploy Entra Cloud Sync (Hybrid Identity)** — Installed the provisioning agent on `DC01`, configured scoping filters, validated Password Hash Sync.
 
 ---
 
-## Phase 2: Authentication, Access & Zero Trust (SC-300) 🚧
+## Phase 2: Authentication, Access & Zero Trust (SC-300) 
 *Focus: Securing user sign-ins, automating group management, and enforcing Conditional Access.*
 
 * **Step 1: Validate Hybrid Sign-Ins & Source of Authority (SoA)** — Test Password Hash Sync sign-ins via `myapps.microsoft.com` and verify on-premises attribute write-restrictions.
@@ -33,7 +31,7 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 
 ---
 
-## Phase 3: Identity Governance & Lifecycle Management (SC-300) ⏳
+## Phase 3: Identity Governance & Lifecycle Management (SC-300) 
 *Focus: Implementing least privilege, Just-in-Time access, and automated identity lifecycles.*
 
 * **Step 1: Privileged Identity Management (PIM)** — Assign Marcus as *Eligible* (not Active) for least-privilege roles (e.g., Security Reader) requiring MFA and justification for activation.
