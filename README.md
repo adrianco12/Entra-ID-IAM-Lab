@@ -12,7 +12,7 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 ## [Phase 1: Hybrid Environment Setup](Phase-1-Hybrid-Environment-Setup)
 *Goal: Building the on-premises AD DS environment and establishing hybrid identity sync with Microsoft Entra ID.*
 
-* **Step 1: Architecture Overview** — Defined the hybrid topology and explained why I chose the architecture in this lab. 
+* **Step 1: [Architecture Overview](Phase-1-Hybrid-Environment-Setup\Step 1_ Architecture_Overview.pdf)** — Defined the hybrid topology and explained why I chose the architecture in this lab. 
 * **Step 2: Entra ID Tenant and Windows Server Setup** — Provisioned the Entra ID tenant and configured the Windows Server 2022 VM in VirtualBox.
 * **Step 3: Promoting to Active Directory Domain Controller** — Installed AD DS and promoted `DC01` to establish the `apex.local` forest and domain.
 * **Step 4: Creating Organizational Units and Accounts** — Built the `ApexCorp` OU structure and created test user accounts to simulate existing on-prem data.
