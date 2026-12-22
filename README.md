@@ -19,7 +19,7 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 * **Step 5: [Deploy Entra Cloud Sync](Phase-1-Hybrid-Environment-Setup/5-Deploy_Entra_Cloud_Sync.pdf)** — Installed the provisioning agent on `DC01` and connected our on-prem AD server to Entra ID. 
 ---
 
-## Phase 2: Authentication, Access & Zero Trust (SC-300) 
+## Phase 2: Entra ID Core Management & Zero Trust (SC-300) 
 *Goal: TBD *
 
 ---
