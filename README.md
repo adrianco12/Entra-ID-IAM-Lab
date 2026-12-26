@@ -26,7 +26,7 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 * **Step 2: Automating the Employee Identity Lifecycle** — Took we learned from the previous step and created automation scripts for efficiency, consistency, and auditability.
 ---
 
-## Phase 3: Identity Governance & Lifecycle Management (SC-300) 
+## Phase 3: TBD
 *Goal: TBD*
 
 
