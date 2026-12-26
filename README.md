@@ -19,9 +19,11 @@ A hands-on, zero-cost hybrid Identity and Access Management (IAM) home lab simul
 * **Step 5: [Deploy Entra Cloud Sync](Phase-1-Hybrid-Environment-Setup/5-Deploy_Entra_Cloud_Sync.pdf)** — Installed the provisioning agent on `DC01` and connected our on-prem AD server to Entra ID. 
 ---
 
-## Phase 2: Entra ID Core Management & Zero Trust (SC-300) 
-*Goal: TBD *
+## Phase 2: IAM Administration and Governance
+*Goal: Practice the tasks of an IAM Analyst or Administrator such as performing the JML process, implementing automation, CA Policies, and audit reviews*
 
+* **Step 1: Employee Identity Lifecycle — Performed the a joiner, mover, and leaver (JML) process, simulating the work of an IAM Analyst.
+* **Step 2: Automating the Employee Identity Lifecycle — Took we learned from the previous step and created automation scripts for efficiency, consistency, and auditability.
 ---
 
 ## Phase 3: Identity Governance & Lifecycle Management (SC-300) 
